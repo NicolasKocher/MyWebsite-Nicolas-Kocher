@@ -96,14 +96,13 @@
     justify-content: center;
     position: relative;
 
-    img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 50%;
-      box-shadow: var(--shadow);
-      z-index: 1;
-      position: relative;
-    }
+      img {
+        max-width: 100%;
+        height: auto;
+        box-shadow: var(--shadow);
+        z-index: 1;
+        position: relative;
+      }
 
     &::before {
       content: "";

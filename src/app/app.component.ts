@@ -68,24 +68,33 @@ export class AppComponent implements OnInit {
       return;
     }
 
-    // Fade-in-Animationen
-    const fadeElements = document.querySelectorAll('.fade-in');
-    fadeElements.forEach((element) => {
-      ScrollTrigger.create({
-        trigger: element,
-        start: 'top 80%',
-        onEnter: () => element.classList.add('active'),
+      // Fade-in animations
+      const fadeElements = document.querySelectorAll('.fade-in');
+      fadeElements.forEach((element) => {
+        gsap.from(element, {
+          opacity: 0,
+          duration: 0.8,
+          ease: 'power1.out',
+          scrollTrigger: {
+            trigger: element,
+            start: 'top 80%',
+          },
+        });
       });
-    });
 
-    // Slide-up-Animationen
-    const slideElements = document.querySelectorAll('.slide-up');
-    slideElements.forEach((element) => {
-      ScrollTrigger.create({
-        trigger: element,
-        start: 'top 85%',
-        onEnter: () => element.classList.add('active'),
+      // Slide-up animations
+      const slideElements = document.querySelectorAll('.slide-up');
+      slideElements.forEach((element) => {
+        gsap.from(element, {
+          opacity: 0,
+          y: 30,
+          duration: 0.8,
+          ease: 'power2.out',
+          scrollTrigger: {
+            trigger: element,
+            start: 'top 85%',
+          },
+        });
       });
-    });
   }
 }

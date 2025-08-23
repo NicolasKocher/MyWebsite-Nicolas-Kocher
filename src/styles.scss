@@ -20,10 +20,12 @@
   --shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
   --gradient-primary: linear-gradient(135deg, #2563eb, #9333ea);
   --gradient-secondary: linear-gradient(135deg, #9333ea, #14b8a6);
-  --border-radius: 8px;
-  --transition: all 0.3s ease;
-  --container-width: 1200px;
-}
+    --border-radius: 8px;
+    --transition: all 0.3s ease;
+    --container-width: 1200px;
+    --header-bg: rgba(255, 255, 255, 0.6);
+    --header-bg-scrolled: rgba(255, 255, 255, 0.8);
+  }
 
 /* Dark Theme Variablen */
 .dark-theme {
@@ -33,10 +35,12 @@
   --card-background: #1e1e1e;
   --section-background: #181818;
   --footer-background: #1a1a1a;
-  --border-color: #333;
-  --input-background: #2a2a2a;
-  --shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
-}
+    --border-color: #333;
+    --input-background: #2a2a2a;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    --header-bg: rgba(18, 18, 18, 0.6);
+    --header-bg-scrolled: rgba(18, 18, 18, 0.8);
+  }
 
 * {
   margin: 0;
@@ -124,24 +128,13 @@ a:hover {
 }
 
 /* Animation classes */
-.fade-in {
+.fade-in,
+.slide-up {
   opacity: 0;
-  transition: opacity 0.6s ease-in;
-}
-
-.fade-in.active {
-  opacity: 1;
 }
 
 .slide-up {
-  opacity: 0;
   transform: translateY(30px);
-  transition: all 0.6s ease-out;
-}
-
-.slide-up.active {
-  opacity: 1;
-  transform: translateY(0);
 }
 
 /* Responsive styles */
