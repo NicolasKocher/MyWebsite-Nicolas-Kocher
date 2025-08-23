@@ -1,25 +1,25 @@
 /* You can add global styles to this file, and also import other style files */
 
 /* Globale Styles */
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 @import "@fortawesome/fontawesome-free/css/all.min.css";
 
 /* Light Theme Variablen (Standard) */
 :root {
-  --primary-color: #7702ff;
-  --secondary-color: #ff41f8;
-  --accent-color: #f0060b;
-  --text-color: #333;
-  --light-text-color: #666;
-  --background-color: #fff;
-  --card-background: #fff;
-  --section-background: #f9f9f9;
-  --footer-background: #f9f9ff;
-  --border-color: #eee;
-  --input-background: #fff;
-  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  --gradient-primary: linear-gradient(120deg, #7702ff, #cc26d5, #f0060b);
-  --gradient-secondary: linear-gradient(90deg, #7702ff, #cc26d5);
+  --primary-color: #2563eb;
+  --secondary-color: #9333ea;
+  --accent-color: #14b8a6;
+  --text-color: #334155;
+  --light-text-color: #64748b;
+  --background-color: #ffffff;
+  --card-background: #ffffff;
+  --section-background: #f8fafc;
+  --footer-background: #f1f5f9;
+  --border-color: #e2e8f0;
+  --input-background: #ffffff;
+  --shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  --gradient-primary: linear-gradient(135deg, #2563eb, #9333ea);
+  --gradient-secondary: linear-gradient(135deg, #9333ea, #14b8a6);
   --border-radius: 8px;
   --transition: all 0.3s ease;
   --container-width: 1200px;
@@ -49,7 +49,7 @@ html {
 }
 
 body {
-  font-family: "Inter", sans-serif;
+  font-family: "Poppins", sans-serif;
   line-height: 1.6;
   color: var(--text-color);
   background-color: var(--background-color);
@@ -102,8 +102,8 @@ a:hover {
   padding: 0.8rem 1.8rem;
   background: var(--gradient-primary);
   color: white;
-  border-radius: var(--border-radius);
-  font-weight: 500;
+  border-radius: 9999px;
+  font-weight: 600;
   transition: var(--transition);
   border: none;
   cursor: pointer;
