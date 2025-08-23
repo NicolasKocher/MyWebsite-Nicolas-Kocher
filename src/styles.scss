@@ -130,11 +130,11 @@ a:hover {
 /* Animation classes */
 .fade-in,
 .slide-up {
-  opacity: 0;
+  opacity: 1;
 }
 
 .slide-up {
-  transform: translateY(30px);
+  transform: translateY(0);
 }
 
 /* Responsive styles */
